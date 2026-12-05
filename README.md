@@ -84,16 +84,6 @@ change % = ((next_value - current_value) / current_value) * 100
 
 > HSV thresholds are heuristic. Tune the ranges in `image_features()` to match your camera and lighting. "Foreground" is the union of the green, yellow and brown masks, not a learned segmentation.
 
-## Results
-
-| Metric | Value |
-|--------|-------|
-| Backbone | _fill in_ |
-| Image size | _fill in_ |
-| Val accuracy | _fill in_ |
-| Val macro F1 | _fill in_ |
-
-_Add your curves and confusion matrix screenshots here._
 
 ## Inference Example
 
