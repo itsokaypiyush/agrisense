@@ -142,6 +142,3 @@ All are preinstalled on Colab except `timm`, which the script installs automatic
 └── README.md
 ```
 
-## License
-
-Add your preferred license here (e.g. MIT).
