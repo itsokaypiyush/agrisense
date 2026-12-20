@@ -1,0 +1,51 @@
+stage_id,sheet_index,image_id,rating,note
+0,1,Sunflower Stage Original/Stage1 (Young_Bud)/Young_Bud_30.jpg,good,
+0,2,Sunflower Stage Original/Stage1 (Young_Bud)/Young_Bud_186.jpg,good,
+0,3,Sunflower Stage Original/Stage1 (Young_Bud)/Young_Bud_96.jpg,fail,head includes a whole adjacent leaf
+0,4,Sunflower Stage Original/Stage1 (Young_Bud)/Young_Bud_98.jpg,fail,leaks into stem and hand
+0,5,Sunflower Stage Original/Stage1 (Young_Bud)/Young_Bud_112.jpg,good,
+0,6,Sunflower Stage Original/Stage1 (Young_Bud)/Young_Bud_196.jpg,good,
+0,7,Sunflower Stage Original/Stage1 (Young_Bud)/Young_Bud_46.jpg,good,
+0,8,Sunflower Stage Original/Stage1 (Young_Bud)/Young_Bud_87.jpg,partial,small stem leak
+0,9,Sunflower Stage Original/Stage1 (Young_Bud)/Young_Bud_17.jpg,partial,stem leak below bud
+0,10,Sunflower Stage Original/Stage1 (Young_Bud)/Young_Bud_231.jpg,partial,leaf leak right
+1,1,Sunflower Stage Original/Stage2 (Mature_Bud)/Mature_Bud_164.jpg,good,
+1,2,Sunflower Stage Original/Stage2 (Mature_Bud)/Mature_Bud_194.jpg,good,
+1,3,Sunflower Stage Original/Stage2 (Mature_Bud)/Mature_Bud_7.jpg,partial,close-up; disc only partly labelled
+1,4,Sunflower Stage Original/Stage2 (Mature_Bud)/Mature_Bud_170.jpg,good,
+1,5,Sunflower Stage Original/Stage2 (Mature_Bud)/Mature_Bud_184.jpg,partial,leaf leak left
+1,6,Sunflower Stage Original/Stage2 (Mature_Bud)/Mature_Bud_199.jpg,fail,merges with a second flower behind
+1,7,Sunflower Stage Original/Stage2 (Mature_Bud)/Mature_Bud_175.jpg,partial,leaf leak top
+1,8,Sunflower Stage Original/Stage2 (Mature_Bud)/Mature_Bud_243.jpg,good,
+1,9,Sunflower Stage Original/Stage2 (Mature_Bud)/Mature_Bud_165.jpg,partial,leaf leak top
+1,10,Sunflower Stage Original/Stage2 (Mature_Bud)/Mature_Bud_17.jpg,partial,fills frame; disc mostly labelled petals
+2,1,Sunflower Stage Original/Stage3 (Early_Bloom)/Early_Bloom_45.jpg,good,
+2,2,Sunflower Stage Original/Stage3 (Early_Bloom)/Early_Bloom_149.jpg,partial,disc under-labelled
+2,3,Sunflower Stage Original/Stage3 (Early_Bloom)/Early_Bloom_196.jpg,fail,leaks into stem and background
+2,4,Sunflower Stage Original/Stage3 (Early_Bloom)/Early_Bloom_84.jpg,partial,disc labelled as petals
+2,5,Sunflower Stage Original/Stage3 (Early_Bloom)/Early_Bloom_71.jpg,good,
+2,6,Sunflower Stage Original/Stage3 (Early_Bloom)/Early_Bloom_198.jpg,partial,disc labelled as petals
+2,7,Sunflower Stage Original/Stage3 (Early_Bloom)/Early_Bloom_54.jpg,partial,disc labelled as petals
+2,8,Sunflower Stage Original/Stage3 (Early_Bloom)/Early_Bloom_163.jpg,good,
+2,9,Sunflower Stage Original/Stage3 (Early_Bloom)/Early_Bloom_128.jpg,good,
+2,10,Sunflower Stage Original/Stage3 (Early_Bloom)/Early_Bloom_145.jpg,good,
+3,1,Sunflower Stage Original/Stage4 (Full_Bloom)/Full_Bloom_111.jpg,good,
+3,2,Sunflower Stage Original/Stage4 (Full_Bloom)/Full_Bloom_69.jpg,good,
+3,3,Sunflower Stage Original/Stage4 (Full_Bloom)/Full_Bloom_25.jpg,good,
+3,4,Sunflower Stage Original/Stage4 (Full_Bloom)/Full_Bloom_70.jpg,good,
+3,5,Sunflower Stage Original/Stage4 (Full_Bloom)/Full_Bloom_131.jpg,good,
+3,6,Sunflower Stage Original/Stage4 (Full_Bloom)/Full_Bloom_164.jpg,good,
+3,7,Sunflower Stage Original/Stage4 (Full_Bloom)/Full_Bloom_188.jpg,partial,leak top-left
+3,8,Sunflower Stage Original/Stage4 (Full_Bloom)/Full_Bloom_104.jpg,good,
+3,9,Sunflower Stage Original/Stage4 (Full_Bloom)/Full_Bloom_24.jpg,partial,leak left and bottom
+3,10,Sunflower Stage Original/Stage4 (Full_Bloom)/Full_Bloom_29.jpg,good,
+4,1,Sunflower Stage Original/Stage5 (Wilted)/Wilted_258.jpg,partial,leaf leak left
+4,2,Sunflower Stage Original/Stage5 (Wilted)/Wilted_184.jpg,good,
+4,3,Sunflower Stage Original/Stage5 (Wilted)/Wilted_244.jpg,good,
+4,4,Sunflower Stage Original/Stage5 (Wilted)/Wilted_155.jpg,partial,leaf leak right
+4,5,Sunflower Stage Original/Stage5 (Wilted)/Wilted_23.jpg,good,
+4,6,Sunflower Stage Original/Stage5 (Wilted)/Wilted_265.jpg,good,
+4,7,Sunflower Stage Original/Stage5 (Wilted)/Wilted_175.jpg,good,segmentation fine; image looks like full bloom (possible label noise)
+4,8,Sunflower Stage Original/Stage5 (Wilted)/Wilted_302.jpg,good,segmentation fine; image looks like full bloom (possible label noise)
+4,9,Sunflower Stage Original/Stage5 (Wilted)/Wilted_248.jpg,partial,head merged with blurred foliage
+4,10,Sunflower Stage Original/Stage5 (Wilted)/Wilted_52.jpg,good,

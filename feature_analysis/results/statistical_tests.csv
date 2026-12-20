@@ -1,0 +1,106 @@
+feature,test,comparison,statistic,p_value,p_holm,effect_size,effect_measure,n,significant_0_05
+head_area_ratio,kruskal_wallis,all stages,429.202,1.36011e-91,,0.373312,epsilon_squared,1144,True
+head_area_ratio,mann_whitney_u,Young Bud -> Mature Bud,42425,2.25148e-23,6.75443e-23,0.531395,cliffs_delta,472,True
+head_area_ratio,mann_whitney_u,Mature Bud -> Early Bloom,32019.5,6.85365e-07,6.85365e-07,0.271953,cliffs_delta,452,True
+head_area_ratio,mann_whitney_u,Early Bloom -> Full Bloom,31920,1.56532e-32,6.26128e-32,0.697376,cliffs_delta,388,True
+head_area_ratio,mann_whitney_u,Full Bloom -> Wilted,12806,5.61132e-22,1.12226e-21,-0.522841,cliffs_delta,473,True
+head_diameter_ratio,kruskal_wallis,all stages,439.75,7.13797e-94,,0.382573,epsilon_squared,1144,True
+head_diameter_ratio,mann_whitney_u,Young Bud -> Mature Bud,43257,6.67775e-26,2.00332e-25,0.561427,cliffs_delta,472,True
+head_diameter_ratio,mann_whitney_u,Mature Bud -> Early Bloom,32019.5,6.85365e-07,6.85365e-07,0.271953,cliffs_delta,452,True
+head_diameter_ratio,mann_whitney_u,Early Bloom -> Full Bloom,31908,1.78248e-32,7.12992e-32,0.696738,cliffs_delta,388,True
+head_diameter_ratio,mann_whitney_u,Full Bloom -> Wilted,12824,6.32868e-22,1.26574e-21,-0.52217,cliffs_delta,473,True
+circularity,kruskal_wallis,all stages,256.581,2.48702e-54,,0.221757,epsilon_squared,1144,True
+circularity,mann_whitney_u,Young Bud -> Mature Bud,15876,1.21433e-15,3.64298e-15,-0.426932,cliffs_delta,472,True
+circularity,mann_whitney_u,Mature Bud -> Early Bloom,12945,7.33268e-19,2.93307e-18,-0.485769,cliffs_delta,452,True
+circularity,mann_whitney_u,Early Bloom -> Full Bloom,15126,0.000862643,0.000862643,-0.195661,cliffs_delta,388,True
+circularity,mann_whitney_u,Full Bloom -> Wilted,35694,1.1892e-09,2.37841e-09,0.32998,cliffs_delta,473,True
+aspect_ratio,kruskal_wallis,all stages,221.727,7.96782e-47,,0.191156,epsilon_squared,1144,True
+aspect_ratio,mann_whitney_u,Young Bud -> Mature Bud,37545,2.75468e-11,8.26405e-11,0.355244,cliffs_delta,472,True
+aspect_ratio,mann_whitney_u,Mature Bud -> Early Bloom,25166,0.995949,0.995949,-0.000297932,cliffs_delta,452,False
+aspect_ratio,mann_whitney_u,Early Bloom -> Full Bloom,29120,9.55811e-21,3.82324e-20,0.548483,cliffs_delta,388,True
+aspect_ratio,mann_whitney_u,Full Bloom -> Wilted,18831,3.82765e-08,7.65529e-08,-0.298346,cliffs_delta,473,True
+solidity,kruskal_wallis,all stages,157.143,5.99216e-33,,0.134454,epsilon_squared,1144,True
+solidity,mann_whitney_u,Young Bud -> Mature Bud,21461,2.40236e-05,7.20709e-05,-0.225333,cliffs_delta,472,True
+solidity,mann_whitney_u,Mature Bud -> Early Bloom,28953,0.00612259,0.00612259,0.150138,cliffs_delta,452,True
+solidity,mann_whitney_u,Early Bloom -> Full Bloom,29417,7.26843e-22,2.90737e-21,0.564276,cliffs_delta,388,True
+solidity,mann_whitney_u,Full Bloom -> Wilted,20790,3.27797e-05,7.20709e-05,-0.225352,cliffs_delta,473,True
+petal_ratio,kruskal_wallis,all stages,823.025,7.90278e-177,,0.719074,epsilon_squared,1144,True
+petal_ratio,mann_whitney_u,Young Bud -> Mature Bud,52474,5.30681e-64,1.59204e-63,0.894129,cliffs_delta,472,True
+petal_ratio,mann_whitney_u,Mature Bud -> Early Bloom,49897,6.49862e-72,2.59945e-71,0.982124,cliffs_delta,452,True
+petal_ratio,mann_whitney_u,Early Bloom -> Full Bloom,27785,4.22984e-16,4.22984e-16,0.477493,cliffs_delta,388,True
+petal_ratio,mann_whitney_u,Full Bloom -> Wilted,2821,3.99288e-61,7.98576e-61,-0.894888,cliffs_delta,473,True
+disc_ratio,kruskal_wallis,all stages,764.127,4.52044e-164,,0.667364,epsilon_squared,1144,True
+disc_ratio,mann_whitney_u,Young Bud -> Mature Bud,40210,2.69663e-21,5.39327e-21,0.451441,cliffs_delta,472,True
+disc_ratio,mann_whitney_u,Mature Bud -> Early Bloom,24277,0.500163,0.500163,-0.0356128,cliffs_delta,452,False
+disc_ratio,mann_whitney_u,Early Bloom -> Full Bloom,33329.5,5.03972e-40,1.51192e-39,0.772327,cliffs_delta,388,True
+disc_ratio,mann_whitney_u,Full Bloom -> Wilted,47448.5,1.75542e-45,7.02167e-45,0.76796,cliffs_delta,473,True
+disc_to_flower_ratio,kruskal_wallis,all stages,500.113,6.33275e-107,,0.48307,epsilon_squared,1032,True
+disc_to_flower_ratio,mann_whitney_u,Young Bud -> Mature Bud,15999.5,0.0346666,0.0346666,0.131106,cliffs_delta,361,True
+disc_to_flower_ratio,mann_whitney_u,Mature Bud -> Early Bloom,18766.5,1.18353e-05,2.36706e-05,-0.233301,cliffs_delta,445,True
+disc_to_flower_ratio,mann_whitney_u,Early Bloom -> Full Bloom,31953.5,4.14984e-33,1.24495e-32,0.699157,cliffs_delta,388,True
+disc_to_flower_ratio,mann_whitney_u,Full Bloom -> Wilted,49375.5,8.86121e-55,3.54448e-54,0.846262,cliffs_delta,472,True
+yellow_ratio,kruskal_wallis,all stages,820.79,2.40937e-176,,0.717112,epsilon_squared,1144,True
+yellow_ratio,mann_whitney_u,Young Bud -> Mature Bud,52502,3.15152e-63,9.45457e-63,0.89514,cliffs_delta,472,True
+yellow_ratio,mann_whitney_u,Mature Bud -> Early Bloom,49850,1.19995e-71,4.79979e-71,0.980257,cliffs_delta,452,True
+yellow_ratio,mann_whitney_u,Early Bloom -> Full Bloom,30232,4.27725e-25,4.27725e-25,0.607615,cliffs_delta,388,True
+yellow_ratio,mann_whitney_u,Full Bloom -> Wilted,2711,1.16048e-61,2.32095e-61,-0.898987,cliffs_delta,473,True
+green_ratio,kruskal_wallis,all stages,972.763,2.85184e-209,,0.850538,epsilon_squared,1144,True
+green_ratio,mann_whitney_u,Young Bud -> Mature Bud,4261,1.15164e-56,3.45491e-56,-0.846193,cliffs_delta,472,True
+green_ratio,mann_whitney_u,Mature Bud -> Early Bloom,4164,1.94449e-52,3.88899e-52,-0.834588,cliffs_delta,452,True
+green_ratio,mann_whitney_u,Early Bloom -> Full Bloom,888.5,2.1213e-59,8.48522e-59,-0.952753,cliffs_delta,388,True
+green_ratio,mann_whitney_u,Full Bloom -> Wilted,44769.5,6.14986e-35,6.14986e-35,0.668138,cliffs_delta,473,True
+brown_ratio,kruskal_wallis,all stages,785.738,9.42797e-169,,0.686338,epsilon_squared,1144,True
+brown_ratio,mann_whitney_u,Young Bud -> Mature Bud,48791,1.83313e-46,5.49939e-46,0.761185,cliffs_delta,472,True
+brown_ratio,mann_whitney_u,Mature Bud -> Early Bloom,18785,3.59338e-06,3.59338e-06,-0.253779,cliffs_delta,452,True
+brown_ratio,mann_whitney_u,Early Bloom -> Full Bloom,30893,6.90338e-28,1.38068e-27,0.642764,cliffs_delta,388,True
+brown_ratio,mann_whitney_u,Full Bloom -> Wilted,50270,2.90054e-58,1.16022e-57,0.87309,cliffs_delta,473,True
+mean_hue,kruskal_wallis,all stages,573.543,8.23881e-123,,0.500037,epsilon_squared,1144,True
+mean_hue,mann_whitney_u,Young Bud -> Mature Bud,8567,2.38712e-38,4.77425e-38,-0.690761,cliffs_delta,472,True
+mean_hue,mann_whitney_u,Mature Bud -> Early Bloom,2801,3.2077e-59,9.62311e-59,-0.888732,cliffs_delta,452,True
+mean_hue,mann_whitney_u,Early Bloom -> Full Bloom,174,7.09854e-64,2.83942e-63,-0.990747,cliffs_delta,388,True
+mean_hue,mann_whitney_u,Full Bloom -> Wilted,44511,6.72919e-34,6.72919e-34,0.658507,cliffs_delta,473,True
+mean_saturation,kruskal_wallis,all stages,584.818,2.99055e-125,,0.509937,epsilon_squared,1144,True
+mean_saturation,mann_whitney_u,Young Bud -> Mature Bud,27642,0.967075,0.967075,-0.00221994,cliffs_delta,472,False
+mean_saturation,mann_whitney_u,Mature Bud -> Early Bloom,42113,1.06507e-34,2.13013e-34,0.67291,cliffs_delta,452,True
+mean_saturation,mann_whitney_u,Early Bloom -> Full Bloom,35279,2.49063e-50,7.4719e-50,0.875994,cliffs_delta,388,True
+mean_saturation,mann_whitney_u,Full Bloom -> Wilted,1882,7.63492e-66,3.05397e-65,-0.929876,cliffs_delta,473,True
+mean_value,kruskal_wallis,all stages,491.965,3.66356e-105,,0.428415,epsilon_squared,1144,True
+mean_value,mann_whitney_u,Young Bud -> Mature Bud,30152,0.0976224,0.0976224,0.0883823,cliffs_delta,472,False
+mean_value,mann_whitney_u,Mature Bud -> Early Bloom,44793,5.894e-46,2.3576e-45,0.779371,cliffs_delta,452,True
+mean_value,mann_whitney_u,Early Bloom -> Full Bloom,16321,0.0244728,0.0489456,-0.132116,cliffs_delta,388,True
+mean_value,mann_whitney_u,Full Bloom -> Wilted,6948,1.77162e-42,5.31487e-42,-0.741113,cliffs_delta,473,True
+glcm_contrast,kruskal_wallis,all stages,180.279,6.49483e-38,,0.154767,epsilon_squared,1144,True
+glcm_contrast,mann_whitney_u,Young Bud -> Mature Bud,35430,1.71388e-07,3.42777e-07,0.2789,cliffs_delta,472,True
+glcm_contrast,mann_whitney_u,Mature Bud -> Early Bloom,13303,7.30315e-18,2.92126e-17,-0.471547,cliffs_delta,452,True
+glcm_contrast,mann_whitney_u,Early Bloom -> Full Bloom,17984,0.457158,0.457158,-0.043684,cliffs_delta,388,False
+glcm_contrast,mann_whitney_u,Full Bloom -> Wilted,39098,3.7823e-17,1.13469e-16,0.456815,cliffs_delta,473,True
+glcm_homogeneity,kruskal_wallis,all stages,372.788,2.10269e-79,,0.323783,epsilon_squared,1144,True
+glcm_homogeneity,mann_whitney_u,Young Bud -> Mature Bud,16734,1.15011e-13,2.30021e-13,-0.395961,cliffs_delta,472,True
+glcm_homogeneity,mann_whitney_u,Mature Bud -> Early Bloom,45835,8.96985e-51,3.58794e-50,0.820764,cliffs_delta,452,True
+glcm_homogeneity,mann_whitney_u,Early Bloom -> Full Bloom,16594,0.0452436,0.0452436,-0.117599,cliffs_delta,388,True
+glcm_homogeneity,mann_whitney_u,Full Bloom -> Wilted,11742,3.49846e-25,1.04954e-24,-0.562486,cliffs_delta,473,True
+glcm_energy,kruskal_wallis,all stages,427.244,3.60481e-91,,0.371592,epsilon_squared,1144,True
+glcm_energy,mann_whitney_u,Young Bud -> Mature Bud,18461,4.00595e-10,8.01189e-10,-0.333622,cliffs_delta,472,True
+glcm_energy,mann_whitney_u,Mature Bud -> Early Bloom,47175,2.47893e-57,9.91574e-57,0.873994,cliffs_delta,452,True
+glcm_energy,mann_whitney_u,Early Bloom -> Full Bloom,11390,1.87597e-11,5.62792e-11,-0.394326,cliffs_delta,388,True
+glcm_energy,mann_whitney_u,Full Bloom -> Wilted,18407,7.04637e-09,7.04637e-09,-0.314144,cliffs_delta,473,True
+glcm_correlation,kruskal_wallis,all stages,222.209,6.27326e-47,,0.19158,epsilon_squared,1144,True
+glcm_correlation,mann_whitney_u,Young Bud -> Mature Bud,27507.5,0.894756,0.894756,-0.00707492,cliffs_delta,472,False
+glcm_correlation,mann_whitney_u,Mature Bud -> Early Bloom,26947,0.19842,0.39684,0.0704511,cliffs_delta,452,False
+glcm_correlation,mann_whitney_u,Early Bloom -> Full Bloom,25120.5,1.07341e-08,4.29365e-08,0.335806,cliffs_delta,388,True
+glcm_correlation,mann_whitney_u,Full Bloom -> Wilted,30206.5,0.0207203,0.062161,0.125512,cliffs_delta,473,False
+grey_entropy,kruskal_wallis,all stages,369.067,1.33843e-78,,0.320515,epsilon_squared,1144,True
+grey_entropy,mann_whitney_u,Young Bud -> Mature Bud,38204.5,1.19986e-12,2.39972e-12,0.37905,cliffs_delta,472,True
+grey_entropy,mann_whitney_u,Mature Bud -> Early Bloom,3820,4.13874e-54,1.6555e-53,-0.848253,cliffs_delta,452,True
+grey_entropy,mann_whitney_u,Early Bloom -> Full Bloom,26147,2.96402e-11,2.96402e-11,0.390391,cliffs_delta,388,True
+grey_entropy,mann_whitney_u,Full Bloom -> Wilted,38907,1.14893e-16,3.44678e-16,0.449698,cliffs_delta,473,True
+bloom_index,kruskal_wallis,all stages,919.383,1.05178e-197,,0.803673,epsilon_squared,1144,True
+bloom_index,mann_whitney_u,Young Bud -> Mature Bud,51638,9.58291e-60,2.87487e-59,0.863952,cliffs_delta,472,True
+bloom_index,mann_whitney_u,Mature Bud -> Early Bloom,50068,6.92573e-73,2.77029e-72,0.988917,cliffs_delta,452,True
+bloom_index,mann_whitney_u,Early Bloom -> Full Bloom,36792,1.18249e-59,2.87487e-59,0.956449,cliffs_delta,388,True
+bloom_index,mann_whitney_u,Full Bloom -> Wilted,10320.5,7.9992e-30,7.9992e-30,-0.615452,cliffs_delta,473,True
+wilting_index,kruskal_wallis,all stages,577.734,1.02041e-123,,0.587241,epsilon_squared,982,True
+wilting_index,mann_whitney_u,Young Bud -> Mature Bud,4432,1.82408e-09,1.82408e-09,-0.472381,cliffs_delta,310,True
+wilting_index,mann_whitney_u,Mature Bud -> Early Bloom,4763,2.66586e-47,7.99758e-47,-0.800544,cliffs_delta,439,True
+wilting_index,mann_whitney_u,Early Bloom -> Full Bloom,28493,1.73981e-18,3.47963e-18,0.515142,cliffs_delta,388,True
+wilting_index,mann_whitney_u,Full Bloom -> Wilted,50586,8.5067e-60,3.40268e-59,0.884865,cliffs_delta,473,True

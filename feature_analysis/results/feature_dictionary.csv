@@ -1,0 +1,22 @@
+feature,group,description,reported_unit
+head_area_ratio,shape,head pixels / image pixels,pp
+head_diameter_ratio,shape,equivalent head diameter / image diagonal,%
+circularity,shape,4*pi*area / perimeter^2 of the head outline (1 = circle),%
+aspect_ratio,shape,minor / major axis of the fitted ellipse (1 = round),%
+solidity,shape,"head area / convex hull area (low = ragged, drooping or spread petals)",%
+petal_ratio,structure,petal pixels / head pixels,pp
+disc_ratio,structure,disc pixels / head pixels,pp
+disc_to_flower_ratio,structure,disc / (disc + petals); None when neither is visible,pp
+yellow_ratio,colour,share of head pixels that are yellow,pp
+green_ratio,colour,share of head pixels that are green,pp
+brown_ratio,colour,"share of head pixels that are brown, dark or dried",pp
+mean_hue,colour,mean OpenCV hue of head pixels / 179,%
+mean_saturation,colour,mean saturation of head pixels / 255,%
+mean_value,colour,mean brightness of head pixels / 255,%
+glcm_contrast,texture,"GLCM contrast inside the head (crop normalised to 96 px, 32 grey levels)",%
+glcm_homogeneity,texture,GLCM homogeneity inside the head,%
+glcm_energy,texture,GLCM energy inside the head,%
+glcm_correlation,texture,GLCM correlation inside the head,%
+grey_entropy,texture,"Shannon entropy of head grey levels, bits (max 8)",%
+bloom_index,composite,(petals + disc) / head: how much of the head is open flower,pp
+wilting_index,composite,brown / (yellow + brown) in the head; None when neither is present,pp
