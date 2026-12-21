@@ -1,6 +1,6 @@
 # 🌻 Sunflower Growth Stage Classifier
 
-A deep learning pipeline that classifies sunflower images into **5 growth stages** using a pretrained `timm` backbone (ConvNeXt-Tiny, with EfficientNet-B2 as automatic fallback). The whole project runs as a **single Google Colab cell**: upload a dataset zip, and it extracts, splits, trains, evaluates, and summarises visual changes between stages.
+A deep learning pipeline that classifies sunflower images into **5 growth stages** using a pretrained `timm` backbone (ConvNeXt-Tiny, with EfficientNet-B2 as automatic fallback). 
 
 ## Growth Stages
 
